@@ -1,4 +1,4 @@
 # week Coursera review
-*PHP
-*Bien
-*Ham
+* PHP
+* Bien
+* Ham
