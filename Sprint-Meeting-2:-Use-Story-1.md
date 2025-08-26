@@ -1,15 +1,15 @@
 # Sprint Meeting 2: User Story 1
 # week Coursera review
-## Giới thiệu PHP
+## PHP
+1.1  Giới thiệu php
+
 Thường dùng để viết backend xây dưng ứng dụng Web mở rộng
-* Cú pháp php:
-'''
-<?php
-'''
-* Cấu trúc điều khiển
+
+1.2  Cú pháp php:
+1.3 Cấu trúc điều khiển
  ** Vòng lặp php: for, while, for each
-* Hàm
-* Vai trò của PHP trong phát triển ứng dụng Web
+1.4 Hàm
+1.5  Vai trò của PHP trong phát triển ứng dụng Web
 * Introduction Laravel
 * Thiết lập môi trường phát triển Laravel
 * Cấu trúc Laravel.
