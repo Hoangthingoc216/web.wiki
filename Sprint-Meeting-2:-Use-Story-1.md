@@ -1,8 +1,11 @@
 # Sprint Meeting 2: User Story 1
 # week Coursera review
-## Introduction PHP
-Thường dùng để viết backend xây dưng ứng dụng WEB MỞ RỘNG
-* Cú pháp php: <?php    (code text...) ?>
+## Giới thiệu PHP
+Thường dùng để viết backend xây dưng ứng dụng Web mở rộng
+* Cú pháp php:
+'''
+<?php
+'''
 * Cấu trúc điều khiển
  ** Vòng lặp php: for, while, for each
 * Hàm
