@@ -3,7 +3,8 @@
 ## PHP
 1.1  Giới thiệu php
 
-Thường dùng để viết backend xây dưng ứng dụng Web mở rộng
+* Thường dùng để viết backend xây dưng ứng dụng Web mở rộng
+* Điều khiển kêt nối và làm việc với cơ sở dữ liệu quan hệ và không quan hệ (ví dụ: MySQL)
 
 1.   Cú pháp php:
 1. Cấu trúc điều khiển
