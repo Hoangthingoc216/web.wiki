@@ -1,9 +1,6 @@
 # week Coursera review
 * Introduction PHP
-*Cú pháp php: 
-<?php
-//...
-?>
+*Cú pháp php: <?php    (code text...) ?>
 * Cấu trúc điều khiển
 Vòng lặp php: for, while, for each
 * Hàm
