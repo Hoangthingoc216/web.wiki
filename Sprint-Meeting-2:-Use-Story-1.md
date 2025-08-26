@@ -5,12 +5,12 @@
 
 Thường dùng để viết backend xây dưng ứng dụng Web mở rộng
 
-1.2  Cú pháp php:
-1.3 Cấu trúc điều khiển
- ** Vòng lặp php: for, while, for each
-1.4 Hàm
-1.5  Vai trò của PHP trong phát triển ứng dụng Web
-* Introduction Laravel
+1.   Cú pháp php:
+1. Cấu trúc điều khiển
+1.  ** Vòng lặp php: for, while, for each
+1.  Hàm
+1.  Vai trò của PHP trong phát triển ứng dụng Web
+1. * Introduction Laravel
 * Thiết lập môi trường phát triển Laravel
 * Cấu trúc Laravel.
 * Laravel Framework 
