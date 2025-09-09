@@ -8,7 +8,11 @@
 * Ánh xạ URL tới bộ xử lý: 
 * Xử lý các phương thức HTTP(s)'
 *
+### Code
 
+```
+Route::get('book', 'App\Http\Controllers\BookController@displayBook');
+```
 ## User story 6: Controller: 
 
 ### What it is
