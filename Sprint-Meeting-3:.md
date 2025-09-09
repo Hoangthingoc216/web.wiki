@@ -23,6 +23,20 @@ Route::get('book', 'App\Http\Controllers\BookController@displayBook');
 * Controller (bộ điều khiển) là thành phần trung gian trong mô hình MVC, chịu trách nhiệm nhận request từ Route, xử lý và tương tác với Model( data) và sau đó liên kết với View .
 * Controller tiếp nhận và xử lý request từ Route ->lấy (ghi) dữ liệu từ Model -> gửi thông tin cần thiết qua View (giao diện) -> trả về response (HTML, CSS, JS) cho client.
 
+### Code
+
+```
+class BookController extends Controller
+{
+    public function displayBook(){
+
+        $bookName = "Lap trinh Web";
+        return(view('Book', compact('bookName')));
+    }
+}
+
+```
+
 ## User story 7: View: 
 
 ### What it is
