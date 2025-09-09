@@ -1,0 +1,23 @@
+# Product Backlog :
+## User story 5: Route: 
+
+### What it is
+
+* route (_hay còn gọi là định tuyến_) là một cơ chế ánh xạ (mapping) giữa địa chỉ URL và các phương thức HTTP(s)(GET, POST, PUT, DELETE) và một bộ điều khiển (controller) trong ứng dụng.
+ Vai trò và chức năng chính của Route:
+* Ánh xạ URL tới bộ xử lý: 
+* Xử lý các phương thức HTTP(s)'
+*
+
+## User story 6: Controller: 
+
+### What it is
+* Controller (bộ điều khiển) là thành phần trung gian trong mô hình MVC, chịu trách nhiệm nhận request từ Route, xử lý và tương tác với Model( data) và sau đó liên kết với View .
+* Controller tiếp nhận và xử lý request từ Route ->lấy (ghi) dữ liệu từ Model -> gửi thông tin cần thiết qua View (giao diện) -> trả về response (HTML, CSS, JS) cho client.
+
+## User story 7: View: 
+
+### What it is
+*View (giao diện hiển thị) nơi hiển thị dữ liệu cho người dùng.
+* View thường được xây dựng bằng HTML, CSS, JavaScript kết hợp với template engine (Blade – Laravel, Jinja2 – Flask, EJS – Express).
+* 
