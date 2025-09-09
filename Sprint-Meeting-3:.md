@@ -13,6 +13,10 @@
 ```
 Route::get('book', 'App\Http\Controllers\BookController@displayBook');
 ```
+
+### Review 
+
+![alt](https://github.com/Hoangthingoc216/web/blob/main/image/ngoc.png)
 ## User story 6: Controller: 
 
 ### What it is
