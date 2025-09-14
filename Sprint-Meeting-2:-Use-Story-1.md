@@ -2,9 +2,9 @@
 # week Coursera review
 ## PHP
 1.1  Giới thiệu php  
-PHP, viết tắt của "Hypertext Preprocessor"-thành phần quan trọng trong phát triển web cho phép máy chủ tạo ra các trang web động.  
-PHP hoạt động liền mạch với HTML, cho phép các nhà phát triển kết hợp nội dung tĩnh và động trong một trang web duy nhất. 
-* Thường dùng để viết backend xây dưng ứng dụng Web mở rộng
+- PHP, viết tắt của "Hypertext Preprocessor"-thành phần quan trọng trong phát triển web cho phép máy chủ tạo ra các trang web động.  
+- PHP hoạt động liền mạch với HTML, cho phép các nhà phát triển kết hợp nội dung tĩnh và động trong một trang web duy nhất. 
+*  Thường dùng để viết backend xây dưng ứng dụng Web mở rộng
 * Điều khiển kêt nối và làm việc với cơ sở dữ liệu quan hệ và không quan hệ (ví dụ: MySQL)
 
 1.   Cú pháp php:
