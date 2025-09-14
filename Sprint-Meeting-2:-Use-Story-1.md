@@ -1,7 +1,7 @@
 # Sprint Meeting 2: User Story 1
 # week Coursera review
 ## PHP
-1.1  Giới thiệu php
+1.1  Giới thiệu php  
 PHP, viết tắt của "Hypertext Preprocessor"-thành phần quan trọng trong phát triển web cho phép máy chủ tạo ra các trang web động.  
 PHP hoạt động liền mạch với HTML, cho phép các nhà phát triển kết hợp nội dung tĩnh và động trong một trang web duy nhất. 
 * Thường dùng để viết backend xây dưng ứng dụng Web mở rộng
