@@ -88,7 +88,24 @@ Xdebug: [Step Debug] Could not connect to debugging client. Tried: localhost:900
 
 ```
 
+3. Db:seed
 
+Luu giu data (code) vao table _nguoidung (HeQTCSDL)
+seeder/Databaseseeder.php
+```
+Nguoidung::create(
+            [
+                'MaNguoiDung' => 'm01',
+                'Hovaten'=>'Ban Ngoc',
+                'Diachi'=>'3 Pham Ngoc Thach, Dong Da, Hanoi',
+            ],
+
+        );
+```
+@nglthu ➜ /workspaces/freedomApp/myFreedom (main) $ php artisan db:seed
+Xdebug: [Step Debug] Could not connect to debugging client. Tried: localhost:9000 (through xdebug.client_host/xdebug.client_port).
+
+   INFO  Seeding database.  
 
 
 ## Tổng Kết (Demo, review: chụp ảnh màn hình)
