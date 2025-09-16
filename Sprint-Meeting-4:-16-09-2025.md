@@ -56,13 +56,39 @@ Xdebug: [Step Debug] Could not connect to debugging client. Tried: localhost:900
 
 ## Tổng Kết (Demo, review: chụp ảnh màn hình)
 
-#User Story 10: Eloquen + ORM
+# User Story 10: Eloquent + ORM
 
 ## WHat it is (Miêu tả)  
+
 Eloquent là ORM (Object Relational Mapper) của Laravel.  
 ORM giúp thao tác DB như thao tác với object thay vì viết SQL thủ công.
 
-## Thực hiện ORM = code (SD key generate, migrade, db:feed)
+## Thực hiện ORM = code (SD key generate, migrate, db:feed)
+
+
+1. Key - generate 
+
+```
+@nglthu ➜ /workspaces/freedomApp/myFreedom (main) $ php artisan key:generate
+Xdebug: [Step Debug] Could not connect to debugging client. Tried: localhost:9000 (through xdebug.client_host/xdebug.client_port).
+
+   INFO  Application key set successfully. 
+
+```
+
+2. Migrate
+
+```
+@nglthu ➜ /workspaces/freedomApp/myFreedom (main) $ php artisan migrate
+Xdebug: [Step Debug] Could not connect to debugging client. Tried: localhost:9000 (through xdebug.client_host/xdebug.client_port).
+
+   INFO  Running migrations.  
+
+  2025_09_16_100904_create__nguoidung_table ............................................................................................ 6.19ms DONE
+
+```
+
+
 
 
 ## Tổng Kết (Demo, review: chụp ảnh màn hình)
