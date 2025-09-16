@@ -39,6 +39,17 @@ Xdebug: [Step Debug] Could not connect to debugging client. Tried: localhost:900
 
    INFO  Migration [database/migrations/2025_09_16_100904_create__nguoidung_table.php] created successfully.  
 
+ public function up(): void
+    {
+        Schema::create('_nguoidung', function (Blueprint $table) {
+            $table->id();
+            $table->timestamps();
+            $table->string('MaNguoiDung');
+            $table->string('Hovaten');
+            $table->string('Diachi');
+
+        });
+    }
 
 ```
 
