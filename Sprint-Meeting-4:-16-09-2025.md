@@ -11,8 +11,15 @@ ví dụ: Người dùng, tài khoản,
   
 ## Code: Tạo Model_BTGK  
 ```
-class Nguoidung{
-$fillable=['MaNguoiDung','Hovaten', 'Diachi',];
+class Nguoidung extends Model
+{
+    
+public $fillable=[
+    'MaNguoiDung',
+    'Hovaten', 
+    'Diachi',
+];
+}
 
 ```
 ## Tổng Kết (Demo, review: chụp ảnh màn hình)
@@ -23,7 +30,17 @@ Migration là cách quản lý schema database bằng code trong Laravel.
 Giúp bạn dễ dàng chia sẻ cấu trúc DB giữa nhiều máy, rollback, hoặc cập nhật.
 
 
-## Thực hiện migration = Code (chuyển đổi table sang code : sử dụng phpartion migration)
+## Thực hiện migration = Code (chuyển đổi table sang code : sử dụng php artisan make:migration  ten_table)
+
+```
+@nglthu ➜ /workspaces/freedomApp/myFreedom (main) $ php artisan make:migration create_Nguoidung_table
+
+Xdebug: [Step Debug] Could not connect to debugging client. Tried: localhost:9000 (through xdebug.client_host/xdebug.client_port).
+
+   INFO  Migration [database/migrations/2025_09_16_100904_create__nguoidung_table.php] created successfully.  
+
+
+```
 
 
 ## Tổng Kết (Demo, review: chụp ảnh màn hình)
