@@ -142,7 +142,7 @@ php artisan serve
 ```
 ### 2.Cấu trúc Laravel.   
 * Sau khi hoàn tất cài đặt, ta sẽ có một cấu trúc dự án Laravel   
-![alt]("C:\Users\Newpc\OneDrive\Hình ảnh\Ảnh chụp màn hình\Screenshot 2025-09-20 003836.png"  
+![alt](https://github.com/Hoangthingoc216/web/blob/main/image/framework.png)  
 
 ### 3. Laravel Framework 
 # Giới thieeu
