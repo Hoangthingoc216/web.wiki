@@ -1,5 +1,6 @@
-# Sprint Meeting 2: User Story 1
+# Sprint Meeting 2:
 # week Coursera review
+# User Story 1:
 ## PHP
 ### 1.1  Giới thiệu php  
 - PHP, viết tắt của "Hypertext Preprocessor"-thành phần quan trọng trong phát triển web cho phép máy chủ tạo ra các trang web động.  
@@ -24,27 +25,92 @@
 /* comment nhiều dòng */
 ```
 
-### 1.3 Cấu trúc điều khiển
-* if-elseif-else:   
-Thường dùng kiểm tra điều kiện logic   
-Ví dụ:   
+### 1.3 Cấu trúc điều khiển   
+1.3.1 if-elseif-else:   
+* Thường dùng kiểm tra điều kiện logic   
+* Ví dụ:   
 ```
-if ($x > 0) {
-    echo "Số dương";
-} 
-elseif ($x == 0) {
-    echo "Bằng 0";
-} 
-else {
-    echo "Số âm";
+if (điều_kiện_1) {
+    // Khối lệnh chạy khi điều_kiện_1 đúng;
+} elseif (điều_kiện_2) {
+    // Khối lệnh chạy khi điều_kiện_2 đúng;
+} else {
+    // Khối lệnh chạy khi không điều kiện nào đúng;
+}
+
+```   
+1.3.2 switch-case   
+* Dùng để kiểm tra nhiều giá trị của cùng 1 biến
+```
+switch (biến) {
+    case giá_trị_1:
+        // Khối lệnh khi biến = giá_trị_1;
+        break;
+    case giá_trị_2:
+        // Khối lệnh khi biến = giá_trị_2;
+        break;
+    default:
+        // Khối lệnh khi không trùng giá trị nào;
 }
 
 ```
 
 
-1.  ** Vòng lặp php: for, while, for each
-1.  Hàm
-1.  Vai trò của PHP trong phát triển ứng dụng Web
+### 1.4 Vòng lặp PHP:
+* Vòng lặp for:   
+Dùng khi biết trước số lần lặp   
+```
+for (khởi_tạo; điều_kiện; bước_lặp) {
+    // Khối lệnh lặp;
+}
+
+```
+
+* Vòng lặp while:   
+Kiểm tra điều kiện trươc khi chạy, có thể không chạy vòng nào   
+```
+while (điều_kiện) {
+    // Khối lệnh lặp;
+}
+
+```
+* Vòng do...while:   
+Chạy ít nhất một lần mới kiểm tra điều kiện   
+```
+do {
+    // Khối lệnh lặp;
+} while (điều_kiện);
+
+```
+
+* foreach:   
+chuyên dụng để duyệt mảng/đối tượng, ngắn gọn và dễ đọc   
+```
+foreach (mảng as phần_tử) {
+    // Khối lệnh với phần_tử;
+}
+
+```
+
+### 1.5 Hàm trong PHP
+* Cấu trúc trung của hàm:
+```
+function tên_hàm(tham_số_1, tham_số_2 = giá_trị_mặc_định, ...) {
+    // Khối lệnh
+    return giá_trị;
+}
+
+```
+* Hàm có thể có hoặc khoogn có tham số
+* Có thể có giá trị trả về (return)
+* Hỗ trợ tham số mặc định
+* Giúp tái sử dụng code
+### 1.6  Vai trò của PHP trong phát triển ứng dụng Web
+* Xử lý logic phía server: đăng nhập, đăng ký, xác thực người dùng.
+* Kết nối và thao tác CSDL: MySQL, PostgreSQL, Oracle…
+* Tạo trang web động: nội dung hiển thị thay đổi theo dữ liệu.
+* Tích hợp API, bảo mật: phân quyền, mã hóa.
+* Hệ sinh thái mạnh: CMS (WordPress, Joomla, Drupal), framework (Laravel, Symfony, CodeIgniter).
 1. * Introduction Laravel
 * Thiết lập môi trường phát triển Laravel
 * Cấu trúc Laravel.
