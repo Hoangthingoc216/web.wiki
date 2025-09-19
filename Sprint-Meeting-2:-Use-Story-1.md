@@ -140,12 +140,12 @@ cd bookManagement
 php artisan serve
 
 ```
-### 2.Cấu trúc Laravel.   
-* Sau khi hoàn tất cài đặt, ta sẽ có một cấu trúc dự án Laravel   
+### 2. Cấu trúc Laravel.   
+* Sau khi hoàn tất cài đặt, ta sẽ có một Laravel framework    
 ![alt](https://github.com/Hoangthingoc216/web/blob/main/image/framework.png)  
 
 ### 3. Laravel Framework 
-# Giới thieeu
+3.1 Giới thiệu Laravel Framework   
 
 # Sprint Meeting
 * 19 August 2025 : 1st Sprint Meeting 1
