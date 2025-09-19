@@ -24,7 +24,24 @@
 /* comment nhiều dòng */
 ```
 
-1. Cấu trúc điều khiển
+### 1.3 Cấu trúc điều khiển
+* if-elseif-else:
+** Thường dùng kiểm tra điều kiện logic
+** Ví dụ:
+```
+if ($x > 0) {
+    echo "Số dương";
+} 
+elseif ($x == 0) {
+    echo "Bằng 0";
+} 
+else {
+    echo "Số âm";
+}
+
+```
+
+
 1.  ** Vòng lặp php: for, while, for each
 1.  Hàm
 1.  Vai trò của PHP trong phát triển ứng dụng Web
