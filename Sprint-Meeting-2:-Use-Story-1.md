@@ -1,7 +1,6 @@
 # Sprint Meeting 2:
 # week Coursera review
-# User Story 1:
-## PHP
+# User Story 1: PHP
 ### 1.1  Giới thiệu php  
 - PHP, viết tắt của "Hypertext Preprocessor"-thành phần quan trọng trong phát triển web cho phép máy chủ tạo ra các trang web động.  
 - PHP hoạt động liền mạch với HTML, cho phép các nhà phát triển kết hợp nội dung tĩnh và động trong một trang web duy nhất. 
@@ -32,9 +31,11 @@
 ```
 if (điều_kiện_1) {
     // Khối lệnh chạy khi điều_kiện_1 đúng;
-} elseif (điều_kiện_2) {
+} 
+elseif (điều_kiện_2) {
     // Khối lệnh chạy khi điều_kiện_2 đúng;
-} else {
+} 
+else {
     // Khối lệnh chạy khi không điều kiện nào đúng;
 }
 
@@ -101,20 +102,49 @@ function tên_hàm(tham_số_1, tham_số_2 = giá_trị_mặc_định, ...) {
 }
 
 ```
-* Hàm có thể có hoặc khoogn có tham số
+* Hàm có thể có hoặc không có tham số
 * Có thể có giá trị trả về (return)
 * Hỗ trợ tham số mặc định
 * Giúp tái sử dụng code
 ### 1.6  Vai trò của PHP trong phát triển ứng dụng Web
+
 * Xử lý logic phía server: đăng nhập, đăng ký, xác thực người dùng.
 * Kết nối và thao tác CSDL: MySQL, PostgreSQL, Oracle…
 * Tạo trang web động: nội dung hiển thị thay đổi theo dữ liệu.
 * Tích hợp API, bảo mật: phân quyền, mã hóa.
 * Hệ sinh thái mạnh: CMS (WordPress, Joomla, Drupal), framework (Laravel, Symfony, CodeIgniter).
-1. * Introduction Laravel
-* Thiết lập môi trường phát triển Laravel
-* Cấu trúc Laravel.
-* Laravel Framework 
+# User Story 2: Laravel
+* Laravel là một PHP Framework mã nguồn mở, mạnh mẽ và phổ biến nhất hiện nay, dùng để xây dựng ứng dụng web.
+* Được phát triển theo mô hình MVC (Model – View – Controller).
+* Laravel giúp lập trình viên viết code ngắn gọn, dễ hiểu, bảo trì tốt.
+
+### 1. Thiết lập môi trường phát triển Laravel   
+1.1 Yêu cầu hệ thống:   
+* PHP ≥ 8.2
+* Composer (trình quản lý package cho PHP)
+* MySQL hoặc SQLite (nếu muốn kết nối database)   
+1.2 Các bước cài đặt:
+* Bước 1: Tao dự án Laravel   
+chạy lệnh:   
+```
+ composer create-project --prefer-dist laravel/laravel bookManagement
+
+```
+* Bước 2: Di chuyển vào thư mục dự án vừa tạo:   
+```
+cd bookManagement
+
+```
+* Bước 3: Chạy server Laravel:
+```
+php artisan serve
+
+```
+### 2.Cấu trúc Laravel.
+* Sau khi hoàn tất cài đặt, ta sẽ có một cấu trúc dự án Laravel: 
+![alt](""C:\Users\Newpc\OneDrive\Hình ảnh\Ảnh chụp màn hình\Screenshot 2025-09-20 003836.png"")  
+
+### 3. Laravel Framework 
 # Giới thieeu
 
 # Sprint Meeting
