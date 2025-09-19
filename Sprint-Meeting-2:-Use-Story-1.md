@@ -25,9 +25,9 @@
 ```
 
 ### 1.3 Cấu trúc điều khiển
-* if-elseif-else:
-** Thường dùng kiểm tra điều kiện logic
-** Ví dụ:
+* if-elseif-else:   
+Thường dùng kiểm tra điều kiện logic   
+Ví dụ:   
 ```
 if ($x > 0) {
     echo "Số dương";
