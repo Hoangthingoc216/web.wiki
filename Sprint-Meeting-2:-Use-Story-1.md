@@ -1,13 +1,20 @@
 # Sprint Meeting 2: User Story 1
 # week Coursera review
 ## PHP
-1.1  Giới thiệu php  
+### 1.1  Giới thiệu php  
 - PHP, viết tắt của "Hypertext Preprocessor"-thành phần quan trọng trong phát triển web cho phép máy chủ tạo ra các trang web động.  
 - PHP hoạt động liền mạch với HTML, cho phép các nhà phát triển kết hợp nội dung tĩnh và động trong một trang web duy nhất. 
 *  Thường dùng để viết backend xây dưng ứng dụng Web mở rộng
-* Điều khiển kêt nối và làm việc với cơ sở dữ liệu quan hệ và không quan hệ (ví dụ: MySQL)
+* Điều khiển kêt nối và làm việc với cơ sở dữ liệu quan hệ và không quan hệ (ví dụ: MySQL, splite)
 
-1.   Cú pháp php:
+### 1.2  Cú pháp php:
+* Mã PHP đucợ đặt trong cặp thẻ:
+```
+<?php
+   // Code PHP
+?>
+
+```
 1. Cấu trúc điều khiển
 1.  ** Vòng lặp php: for, while, for each
 1.  Hàm
