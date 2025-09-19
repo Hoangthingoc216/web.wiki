@@ -1,4 +1,3 @@
-# Sprint Meeting 2:
 # week Coursera review
 # User Story 1: PHP
 ### 1.1  Giới thiệu php  
