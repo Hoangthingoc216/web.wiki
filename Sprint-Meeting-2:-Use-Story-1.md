@@ -18,9 +18,11 @@
 * PHP có phân biệt chữ hoa và chữ thường (case-sensitive)
 * kết thúc câu lệnh bằng dấu ";"
 * Comment trong PHP:  
+```
 // comment 1 dòng  
 # comment 1 dòng   
 /* comment nhiều dòng */
+```
 
 1. Cấu trúc điều khiển
 1.  ** Vòng lặp php: for, while, for each
