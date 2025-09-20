@@ -1,9 +1,7 @@
 # Product Backlog :
-## User story 5: Route: 
-
+## User story 5: Route
 ### What it is
-
-* route (_hay còn gọi là định tuyến_) là một cơ chế ánh xạ (mapping) giữa địa chỉ URL và các phương thức HTTP(s)(GET, POST, PUT, DELETE) và một bộ điều khiển (controller) trong ứng dụng.
+* route (định tuyến) là một cơ chế ánh xạ (mapping) giữa địa chỉ URL và các phương thức HTTP(s)(GET, POST, PUT, DELETE) và một bộ điều khiển (controller) trong ứng dụng.
  Vai trò và chức năng chính của Route:
 * Ánh xạ URL tới bộ xử lý: 
 * Xử lý các phương thức HTTP(s)'
