@@ -145,6 +145,15 @@ php artisan serve
 
 ### 3. Laravel Framework 
 3.1 Giới thiệu Laravel Framework   
+* Laravel là một framework PHP mã nguồn mở
+* Laravel áp dụng mô hình MVC (Model – View – Controller), giúp tổ chức dự án rõ ràng, dễ bảo trì
+* Là framework PHP hiện đại và phổ biến nhất hiện nay   
+3.2 Kiến trúc chính của Laravel
+* Model (Eloquent ORM): đại diện cho bảng trong DB
+* View (Blade): hiển thị giao diện
+* Route: định nghĩa URL trỏ đến controller hoặc closure
+* Middleware: kiểm soát request (ví dụ: chỉ cho phép người đã login)
+
 
 # Sprint Meeting
 * 19 August 2025 : 1st Sprint Meeting 1
