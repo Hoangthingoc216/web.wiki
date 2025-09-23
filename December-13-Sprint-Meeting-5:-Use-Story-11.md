@@ -13,5 +13,5 @@
 ### An toàn sesion
 ### CRUD -> vatication
 * [user] Validation   
-front end Validation (dn chua hợp lệ, email chưa hợp lệ)   
+front end Validation (ns chua hợp lệ, email chưa hợp lệ)   
 Backend Valtdation (username đã tồn tại)
