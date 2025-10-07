@@ -3,10 +3,10 @@
 
 * Code
 
-*Demo (Sreenshot)
+*Demo (Screenshot)
 # User Story 15: API Controller
 * Miêu tả (What is it?)
 
 * Code
 
-*Demo (Sreenshot)
+*Demo (Screenshot)
