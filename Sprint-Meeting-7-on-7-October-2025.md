@@ -5,13 +5,7 @@ Cho phép giao tiếp giữa client và server thông qua các phương thức H
 Mục tiêu: xây dựng một API hoàn chỉnh cho ứng dụng giúp frontend hoặc ứng dụng khác có thể kết nối và sử dụng dữ liệu một cách dễ dàng.
 
 * Code
-```
-public function index()
-    {
-         $users = User::all();
-        return response()->json($users);
-    }
-```
+
 
 * Demo (Screenshot)
 # User Story 15: API Controller
@@ -21,5 +15,11 @@ API Controller chịu trách nhiệm nhận request từ client, gọi đến mo
 
 
 * Code
-
+```
+public function index()
+    {
+         $users = User::all();
+        return response()->json($users);
+    }
+```
 * Demo (Screenshot)
