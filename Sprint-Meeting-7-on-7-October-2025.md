@@ -10,7 +10,7 @@ Mục tiêu: xây dựng một API hoàn chỉnh cho ứng dụng giúp frontend
 # User Story 15: API Controller
 * Miêu tả (What is it?)   
 API Controller trong Laravel là một loại controller chuyên dùng để xử lý các yêu cầu từ API.   
-Nó chịu trách nhiệm nhận request từ client, gọi đến model/service, và trả về response dạng JSON phù hợp.   
+API Controller chịu trách nhiệm nhận request từ client, gọi đến model/service, và trả về response dạng JSON phù hợp.   
 
 
 * Code
