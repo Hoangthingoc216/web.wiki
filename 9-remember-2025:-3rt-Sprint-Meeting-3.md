@@ -61,5 +61,4 @@ class UserController extends Controller
 ```
 
 ### View
-![alt](
-<img width="1050" height="958" alt="Screenshot 2025-10-11 133957" src="https://github.com/user-attachments/assets/dd9926c2-7337-4e8d-b466-a272583dbe9f" />)
+![alt](https://github.com/Hoangthingoc216/web/blob/main/image/controller.png)
