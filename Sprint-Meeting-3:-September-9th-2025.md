@@ -9,8 +9,9 @@
 ### Code
 
 ```
-Route::get('/users', [UserController::class, 'displayUser']);
-
+Route::get('/', function () {
+    return redirect()->route('login');
+});
 ```
 
 ### Review 
