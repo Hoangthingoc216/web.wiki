@@ -3,26 +3,28 @@ Người dùng học từ vựng tiếng anh
 # User Story 8: Database (Model(class)) 
 ## WHat it is (Miêu tả)(kn)  
 * Model:  
-Model là 1 class, kiểu của một đối tượng.
+Model là một class, kiểu của một đối tượng.
 Đối tượng được miêu tả thông qua các biến thành viên và các phương thức hoạt động.   
-Model giúp bạn tương tác với DB thông qua Eloquent ORM mà không cần viết SQL trực tiếp.
+Model giúp tương tác với DB thông qua Eloquent ORM mà không cần viết SQL trực tiếp.
 ví dụ: Người dùng, tài khoản, 
 
   
-## Code: Tạo Model_BTGK  
+## Code: Tạo Model
 ```
-class Nguoidung extends Model
+class User extends Authenticatable
 {
-    
-public $fillable=[
-    'MaNguoiDung',
-    'Hovaten', 
-    'Diachi',
-];
-}
+
+    protected $fillable = [
+        'name',
+        'email',
+        'password',
+        'avatar',
+        'bio',
+        'learning_goal',
+    ];
 
 ```
-## Tổng Kết (Demo, review: chụp ảnh màn hình)
+## review
 
 # User Story 9: Migration
 ## WHat it is (Miêu tả)
