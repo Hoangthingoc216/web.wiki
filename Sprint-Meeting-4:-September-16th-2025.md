@@ -25,7 +25,7 @@ class User extends Authenticatable
 
 ```
 ## review
-
+![alt](https://raw.githubusercontent.com/Hoangthingoc216/web/refs/heads/main/image/view_login.png)
 # User Story 9: Migration
 ## WHat it is (Miêu tả)
 Migration là cách quản lý schema database bằng code trong Laravel.  
