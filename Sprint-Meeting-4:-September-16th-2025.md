@@ -32,31 +32,42 @@ Migration là cách quản lý schema database bằng code trong Laravel.
 Giúp bạn dễ dàng chia sẻ cấu trúc DB giữa nhiều máy, rollback, hoặc cập nhật.
 
 
-## Thực hiện migration = Code (chuyển đổi table sang code : sử dụng php artisan make:migration  ten_table)
+## Thực hiện migration băng· Code (chuyển đổi table sang code : sử dụng php artisan make:migration  ten_table)
 
 ```
-@nglthu ➜ /workspaces/freedomApp/myFreedom (main) $ php artisan make:migration create_Nguoidung_table
+@hoangthingoc216 ➜ /workspaces/WEB/Mindwords (main) $ php artisan make:migration create_users_table
+Xdebug: [Step Debug] Could not connect to debugging client. Tried: localhost:9003 (through xdebug.client_host/xdebug.client_port).
 
-Xdebug: [Step Debug] Could not connect to debugging client. Tried: localhost:9000 (through xdebug.client_host/xdebug.client_port).
-
-   INFO  Migration [database/migrations/2025_09_16_100904_create__nguoidung_table.php] created successfully.  
-
+   INFO  Migration [database/migrations/2025_10_17_195651_create_users_table.php] created successfully.  
  public function up(): void
     {
-        Schema::create('_nguoidung', function (Blueprint $table) {
+        Schema::create('users', function (Blueprint $table) {
             $table->id();
-            $table->timestamps();
-            $table->string('MaNguoiDung');
-            $table->string('Hovaten');
-            $table->string('Diachi');
+
+            // Thông tin cơ bản
+            $table->string('name');
+            $table->string('email')->unique();
+            $table->timestamp('email_verified_at')->nullable();
+            $table->string('password');
+            $table->rememberToken();
 
         });
-    }
 
 ```
 
 
-## Tổng Kết (Demo, review: chụp ảnh màn hình)
+##review   
+@hoangthingoc0 ➜ /workspaces/WEB/Mindwords (main) $ php artisan serve   
+Xdebug: [Step Debug] Could not connect to debugging client. Tried: localhost:9003 (through    xdebug.client_host/xdebug.client_port).   
+
+   INFO  Server running on [http://127.0.0.1:8000].     
+   
+  Press Ctrl+C to stop the server   
+
+  Xdebug: [Step Debug] Could not connect to debugging client. Tried: localhost:9003 (through    xdebug.client_host/xdebug.client_port).   
+  2025-10-17 20:01:34 / ................................. ~ 500.95ms   
+  Xdebug: [Step Debug] Could not connect to debugging client. Tried: localhost:9003 (through    xdebug.client_host/xdebug.client_port).   
+  2025-10-17 20:01:34 /favicon.ico ........................ ~ 0.78ms   
 
 # User Story 10: Eloquent + ORM
 
@@ -70,44 +81,73 @@ ORM giúp thao tác DB như thao tác với object thay vì viết SQL thủ cô
 
 1. Key - generate 
 
+
 ```
-@nglthu ➜ /workspaces/freedomApp/myFreedom (main) $ php artisan key:generate
-Xdebug: [Step Debug] Could not connect to debugging client. Tried: localhost:9000 (through xdebug.client_host/xdebug.client_port).
+@hoangthingoc216 ➜ /workspaces/WEB/Mindwords (main) $ php artisan key:generate
+Xdebug: [Step Debug] Could not connect to debugging client. Tried: localhost:9003 (through xdebug.client_host/xdebug.client_port).
 
    INFO  Application key set successfully. 
-
 ```
 
 2. Migrate
 
 ```
-@nglthu ➜ /workspaces/freedomApp/myFreedom (main) $ php artisan migrate
-Xdebug: [Step Debug] Could not connect to debugging client. Tried: localhost:9000 (through xdebug.client_host/xdebug.client_port).
+@hoangthingoc0 ➜ /workspaces/WEB/Mindwords (main) $ php artisan migrate:fresh
+Xdebug: [Step Debug] Could not connect to debugging client. Tried: localhost:9003 (through xdebug.client_host/xdebug.client_port).
+
+  Dropping all tables ................................ 7.22ms DONE
+
+   INFO  Preparing database.  
+
+  Creating migration table .......................... 30.95ms DONE
 
    INFO  Running migrations.  
 
-  2025_09_16_100904_create__nguoidung_table ............................................................................................ 6.19ms DONE
+  0001_01_01_000001_create_cache_table .............. 16.06ms DONE
+  0001_01_01_000002_create_jobs_table ............... 20.49ms DONE
+  2025_10_17_195651_create_users_table ............... 4.01ms DONE
+
 
 ```
 
 3. Db:seed
 
-Luu giu data (code) vao table _nguoidung (HeQTCSDL)
+Lưu giữ data (code) vào table _user
 seeder/Databaseseeder.php
 ```
-Nguoidung::create(
+user::create(
             [
-                'MaNguoiDung' => 'm01',
-                'Hovaten'=>'Ban Ngoc',
-                'Diachi'=>'3 Pham Ngoc Thach, Dong Da, Hanoi',
+                'name' => 'Thi Ngoc',
+                'email' => 'thingoc@example.com',
+                'password' => bcrypt('password'),
+                'avatar' => null,
+                'role' => 'user',
+                'bio' => 'Hello, I am Thi Ngoc.',
+                'learning_goal' => 'Learn words every day',
+                'points' => 0,
+                'streak_days' => 0,
             ],
 
         );
 ```
-@nglthu ➜ /workspaces/freedomApp/myFreedom (main) $ php artisan db:seed
-Xdebug: [Step Debug] Could not connect to debugging client. Tried: localhost:9000 (through xdebug.client_host/xdebug.client_port).
+@hoangthingoc216 ➜ /workspaces/WEB/Mindwords (main) $ php artisan migrate:fresh --seed
+Xdebug: [Step Debug] Could not connect to debugging client. Tried: localhost:9003 (through xdebug.client_host/xdebug.client_port).
 
-   INFO  Seeding database.  
+  Dropping all tables ................................ 4.91ms DONE
+
+   INFO  Preparing database.  
+
+  Creating migration table ........................... 8.26ms DONE
+
+   INFO  Running migrations.  
+
+  0001_01_01_000001_create_cache_table .............. 10.84ms DONE
+  0001_01_01_000002_create_jobs_table ............... 22.40ms DONE
+  2025_10_17_195651_create_users_table .............. 12.10ms DONE
 
 
-## Tổng Kết (Demo, review: chụp ảnh màn hình)
+   INFO  Seeding database. 
+
+
+##review
+![alt](https://github.com/Hoangthingoc216/web/blob/main/image/aaa.jpg)
