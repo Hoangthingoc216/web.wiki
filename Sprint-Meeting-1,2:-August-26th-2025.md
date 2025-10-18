@@ -153,12 +153,3 @@ php artisan serve
 * View (Blade): hiển thị giao diện
 * Route: định nghĩa URL trỏ đến controller hoặc closure
 * Middleware: kiểm soát request (ví dụ: chỉ cho phép người đã login)
-
-
-# Sprint Meeting
-* 19 August 2025 : 1st Sprint Meeting 1
-.....
-* 26 August 2025: 2nd Sprint Meeting 2
-.....
-* 9 remember 2025: 3rt Sprint Meeting 3
-.....
