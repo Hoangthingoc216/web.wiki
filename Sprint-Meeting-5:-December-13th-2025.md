@@ -75,6 +75,7 @@ public function destroy(Request $request): RedirectResponse
 php artisan breeze:install
 ```
 ![alt](https://github.com/Hoangthingoc216/web/blob/main/image/breeze%20install.jpg)
+![alt](https://github.com/Hoangthingoc216/web/blob/main/image/viewbreeze.jpg)
 ### An toàn sesion
 ### CRUD -> vatication
 * [user] Validation   
