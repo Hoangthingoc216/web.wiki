@@ -75,9 +75,58 @@ public function destroy(Request $request): RedirectResponse
 php artisan breeze:install
 ```
 ![alt](https://github.com/Hoangthingoc216/web/blob/main/image/breeze%20install.jpg)
+* giao diện mặc định của Breeze:
 ![alt](https://github.com/Hoangthingoc216/web/blob/main/image/viewbreeze.jpg)
 ### An toàn sesion
-### CRUD -> vatication
-* [user] Validation   
-front end Validation (ns chua hợp lệ, email chưa hợp lệ)   
-Backend Valtdation (username đã tồn tại)
+### CRUD -> vatication: Hệ thống xác thực
+* Hệ thống xác thực thường đi kèm CRUD (Create – Read – Update – Delete) người dùng.
+Mỗi hành động cần kiểm tra dữ liệu (validation) ở frontend và backend để đảm bảo an toàn.
+
+* front end Validation (ns chưa hợp lệ, email chưa hợp lệ)  
+Kiểm tra ngay trong trình duyệt, giúp người dùng biết lỗi trước khi gửi lên server.
+```
+function togglePassword() {
+    const passwordInput = document.getElementById('password');
+    const toggleIcon = document.querySelector('#togglePassword i');
+    if (passwordInput.type === 'password') {
+        passwordInput.type = 'text';
+        toggleIcon.classList.replace('fa-eye', 'fa-eye-slash');
+    } else {
+        passwordInput.type = 'password';
+        toggleIcon.classList.replace('fa-eye-slash', 'fa-eye');
+    }
+}
+
+document.querySelector('form').addEventListener('submit', () => {
+    const button = document.getElementById('loginButton');
+    button.disabled = true;
+    button.innerHTML = '<span>Đang xử lý...</span><i class="fas fa-spinner fa-spin"></i>';
+});
+```
+
+* Backend Valtdation (username đã tồn tại)  
+Laravel kiểm tra dữ liệu trong LoginController hoặc Auth\AuthenticatedSessionController.
+Nếu sai (email hoặc mật khẩu), dữ liệu vừa tạo sẽ không được gửi và báo lỗi
+```
+{{-- Error Messages --}}
+@if ($errors->any())
+    <div class="alert alert-error">
+        <i class="fas fa-exclamation-circle"></i>
+        <span>{{ $errors->first() }}</span>
+    </div>
+@endif
+
+{{-- Success Messages --}}
+@if (session('success'))
+    <div class="alert alert-success">
+        <i class="fas fa-check-circle"></i>
+        <span>{{ session('success') }}</span>
+    </div>
+@endif
+
+```
+Có nghĩa là : form đã được gửi, server xử lý, rồi trả lỗi lại.    
+Ví dụ: khi tạo mới tài khoản dữ liệu trước khi gửi đi sẽ được kiểm tra (Email có hợp lệ?, password ít nhất 8 ký tự,....
+
+ 
+
