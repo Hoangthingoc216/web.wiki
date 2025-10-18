@@ -158,9 +158,9 @@ Xdebug: [Step Debug] Could not connect to debugging client. Tried: localhost:900
 
 
    INFO  Seeding database. 
+```
 
-
-##review   
+## review   
 Thông tin người dùng   
 Tên: Thi Ngoc   
 Email: thingoc@example.com   
