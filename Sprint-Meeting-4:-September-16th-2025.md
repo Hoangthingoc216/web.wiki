@@ -39,6 +39,7 @@ Giúp bạn dễ dàng chia sẻ cấu trúc DB giữa nhiều máy, rollback, h
 Xdebug: [Step Debug] Could not connect to debugging client. Tried: localhost:9003 (through xdebug.client_host/xdebug.client_port).
 
    INFO  Migration [database/migrations/2025_10_17_195651_create_users_table.php] created successfully.  
+``` 
  public function up(): void
     {
         Schema::create('users', function (Blueprint $table) {
@@ -51,7 +52,17 @@ Xdebug: [Step Debug] Could not connect to debugging client. Tried: localhost:900
             $table->string('password');
             $table->rememberToken();
 
+            // Thông tin bổ sung (khớp với Seeder)
+            $table->string('avatar')->nullable();
+            $table->string('role')->default('user');
+            $table->text('bio')->nullable();
+            $table->string('learning_goal')->nullable();
+            $table->integer('points')->default(0);
+            $table->integer('streak_days')->default(0);
+
+            $table->timestamps();
         });
+    }
 
 ```
 
@@ -115,20 +126,20 @@ Xdebug: [Step Debug] Could not connect to debugging client. Tried: localhost:900
 Lưu giữ data (code) vào table _user
 seeder/Databaseseeder.php
 ```
-user::create(
-            [
-                'name' => 'Thi Ngoc',
-                'email' => 'thingoc@example.com',
-                'password' => bcrypt('password'),
-                'avatar' => null,
-                'role' => 'user',
-                'bio' => 'Hello, I am Thi Ngoc.',
-                'learning_goal' => 'Learn words every day',
-                'points' => 0,
-                'streak_days' => 0,
-            ],
-
-        );
+public function run(): void
+    {
+        User::create([
+            'name' => 'Thi Ngoc',
+            'email' => 'thingoc@example.com',
+            'password' => bcrypt('password'),
+            'avatar' => null,
+            'role' => 'user',
+            'bio' => 'Hello, I am Thi Ngoc.',
+            'learning_goal' => 'Learn words every day',
+            'points' => 0,
+            'streak_days' => 0,
+        ]);
+    }
 ```
 @hoangthingoc216 ➜ /workspaces/WEB/Mindwords (main) $ php artisan migrate:fresh --seed
 Xdebug: [Step Debug] Could not connect to debugging client. Tried: localhost:9003 (through xdebug.client_host/xdebug.client_port).
@@ -149,5 +160,9 @@ Xdebug: [Step Debug] Could not connect to debugging client. Tried: localhost:900
    INFO  Seeding database. 
 
 
-##review
-![alt](https://github.com/Hoangthingoc216/web/blob/main/image/aaa.jpg)
+##review   
+Thông tin người dùng   
+Tên: Thi Ngoc   
+Email: thingoc@example.com   
+Vai trò: user   
+Điểm: 0   
