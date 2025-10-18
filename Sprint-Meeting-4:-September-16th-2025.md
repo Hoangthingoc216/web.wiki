@@ -68,7 +68,7 @@ Xdebug: [Step Debug] Could not connect to debugging client. Tried: localhost:900
 
 
 ##review   
-@hoangthingoc0 ➜ /workspaces/WEB/Mindwords (main) $ php artisan serve   
+@hoangthingoc216 ➜ /workspaces/WEB/Mindwords (main) $ php artisan serve   
 Xdebug: [Step Debug] Could not connect to debugging client. Tried: localhost:9003 (through    xdebug.client_host/xdebug.client_port).   
 
    INFO  Server running on [http://127.0.0.1:8000].     
@@ -103,7 +103,7 @@ Xdebug: [Step Debug] Could not connect to debugging client. Tried: localhost:900
 2. Migrate
 
 ```
-@hoangthingoc0 ➜ /workspaces/WEB/Mindwords (main) $ php artisan migrate:fresh
+@hoangthingoc216 ➜ /workspaces/WEB/Mindwords (main) $ php artisan migrate:fresh
 Xdebug: [Step Debug] Could not connect to debugging client. Tried: localhost:9003 (through xdebug.client_host/xdebug.client_port).
 
   Dropping all tables ................................ 7.22ms DONE
